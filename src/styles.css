@@ -1,0 +1,30 @@
+* { box-sizing: border-box; }
+:root { color: #172337; background: #f5f7fb; font-family: Arial, Helvetica, sans-serif; font-synthesis: none; }
+body { min-height: 100vh; margin: 0; display: grid; place-items: center; padding: 32px 16px; }
+.calculator { width: min(100%, 470px); padding: 38px; background: #fff; border: 1px solid #e7eaf0; border-radius: 18px; box-shadow: 0 16px 48px #263b5912; }
+.intro { margin-bottom: 28px; }
+.eyebrow { margin: 0 0 10px; color: #4263eb; font-size: 11px; font-weight: 700; letter-spacing: .13em; }
+h1 { margin: 0; font-size: clamp(25px, 6vw, 31px); letter-spacing: -.04em; }
+.subtitle { margin: 10px 0 0; color: #758096; font-size: 14px; line-height: 1.55; }
+form { display: grid; gap: 17px; }
+.field { display: grid; gap: 8px; }
+label { color: #39455a; font-size: 13px; font-weight: 600; }
+.input-wrap { height: 48px; display: flex; align-items: center; gap: 10px; padding: 0 14px; color: #858fa1; border: 1px solid #dfe4ec; border-radius: 9px; transition: border-color .15s, box-shadow .15s; }
+.input-wrap:focus-within { border-color: #4263eb; box-shadow: 0 0 0 3px #4263eb1c; }
+.input-wrap.invalid { border-color: #d84141; }
+.input-wrap span { flex: 0 0 auto; font-size: 14px; }
+input { width: 100%; min-width: 0; padding: 0; color: #172337; font: inherit; font-size: 15px; border: 0; outline: 0; background: transparent; }
+input::-webkit-inner-spin-button, input::-webkit-outer-spin-button { margin: 0; }
+input[type=number] { appearance: textfield; }
+.error { color: #c53232; font-size: 12px; }
+button { min-height: 48px; margin-top: 2px; color: white; font: inherit; font-size: 14px; font-weight: 700; border: 0; border-radius: 9px; background: #4263eb; cursor: pointer; transition: background .15s, transform .15s; }
+button:hover { background: #3453d1; }
+button:active { transform: translateY(1px); }
+.results { margin-top: 25px; padding: 22px; border-radius: 12px; background: #f2f5ff; }
+.result-label { margin: 0 0 7px; color: #66738c; font-size: 13px; }
+.emi { margin: 0; color: #2948c7; font-size: 32px; font-weight: 700; letter-spacing: -.04em; }
+.result-divider { height: 1px; margin: 18px 0; background: #dfe5f8; }
+.interest-row { display: flex; justify-content: space-between; gap: 12px; color: #66738c; font-size: 13px; }
+.interest-row strong { color: #25324a; font-size: 14px; }
+.note { margin: 16px 0 0; color: #8791a3; font-size: 11px; line-height: 1.5; }
+@media (max-width: 420px) { .calculator { padding: 27px 22px; } .results { padding: 19px; } }
